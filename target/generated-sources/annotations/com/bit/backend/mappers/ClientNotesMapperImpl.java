@@ -1,0 +1,66 @@
+package com.bit.backend.mappers;
+
+import com.bit.backend.dtos.ClientNotesDto;
+import com.bit.backend.entities.ClientNotesEntity;
+import java.util.ArrayList;
+import java.util.List;
+import javax.annotation.processing.Generated;
+import org.springframework.stereotype.Component;
+
+@Generated(
+    value = "org.mapstruct.ap.MappingProcessor",
+    comments = "version: 1.5.5.Final, compiler: Eclipse JDT (IDE) 3.45.0.v20260224-0835, environment: Java 21.0.10 (Eclipse Adoptium)"
+)
+@Component
+public class ClientNotesMapperImpl implements ClientNotesMapper {
+
+    @Override
+    public ClientNotesDto toClientNotesDto(ClientNotesEntity clientNotesEntity) {
+        if ( clientNotesEntity == null ) {
+            return null;
+        }
+
+        ClientNotesDto clientNotesDto = new ClientNotesDto();
+
+        clientNotesDto.setClientName( clientNotesEntity.getClientName() );
+        clientNotesDto.setId( clientNotesEntity.getId() );
+        clientNotesDto.setNoteContent( clientNotesEntity.getNoteContent() );
+        clientNotesDto.setNoteDate( clientNotesEntity.getNoteDate() );
+        clientNotesDto.setNoteType( clientNotesEntity.getNoteType() );
+        clientNotesDto.setStylistName( clientNotesEntity.getStylistName() );
+
+        return clientNotesDto;
+    }
+
+    @Override
+    public ClientNotesEntity toClientNotesEntity(ClientNotesDto clientNotesDto) {
+        if ( clientNotesDto == null ) {
+            return null;
+        }
+
+        ClientNotesEntity clientNotesEntity = new ClientNotesEntity();
+
+        clientNotesEntity.setClientName( clientNotesDto.getClientName() );
+        clientNotesEntity.setId( clientNotesDto.getId() );
+        clientNotesEntity.setNoteContent( clientNotesDto.getNoteContent() );
+        clientNotesEntity.setNoteDate( clientNotesDto.getNoteDate() );
+        clientNotesEntity.setNoteType( clientNotesDto.getNoteType() );
+        clientNotesEntity.setStylistName( clientNotesDto.getStylistName() );
+
+        return clientNotesEntity;
+    }
+
+    @Override
+    public List<ClientNotesDto> toClientNotesDtoList(List<ClientNotesEntity> clientNotesEntityList) {
+        if ( clientNotesEntityList == null ) {
+            return null;
+        }
+
+        List<ClientNotesDto> list = new ArrayList<ClientNotesDto>( clientNotesEntityList.size() );
+        for ( ClientNotesEntity clientNotesEntity : clientNotesEntityList ) {
+            list.add( toClientNotesDto( clientNotesEntity ) );
+        }
+
+        return list;
+    }
+}
