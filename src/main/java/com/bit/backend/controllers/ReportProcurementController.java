@@ -13,7 +13,7 @@ import com.bit.backend.services.ReportProcurementService;
 import com.bit.backend.exceptions.AppException;
 
 @RestController
-@RequestMapping("/")
+@RequestMapping("/report/procurement")
 public class ReportProcurementController {
 
     private final ReportProcurementService reportProcurementService;
@@ -23,7 +23,7 @@ public class ReportProcurementController {
     }
 
     // . Procurement Report- Pending orders worth >= 1000000
-    @GetMapping("/")
+    @GetMapping("/pending-purchase-orders")
     // line 19 method is the controller's method. line 22 method is the one that
     // calls service class
     public ResponseEntity<List<ReportProcurementDto>> getPendingPurchaseOrders() {

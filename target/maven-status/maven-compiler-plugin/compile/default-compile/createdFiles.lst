@@ -45,6 +45,7 @@ com/bit/backend/mappers/EmployeeLeaveMapper.class
 com/bit/backend/entities/PurchaseOrderDetailEntity.class
 com/bit/backend/services/impl/TaxService.class
 com/bit/backend/entities/Privilege.class
+com/bit/backend/dtos/ReportCancelledAppointmentScheduleDto.class
 com/bit/backend/mappers/ProductCategoryMapperImpl.class
 com/bit/backend/mappers/InventoryMapper.class
 com/bit/backend/services/EmployeeScheduleServiceI.class
@@ -85,6 +86,7 @@ com/bit/backend/services/impl/StaffServicesService.class
 com/bit/backend/services/ReportProductSalesServiceI.class
 com/bit/backend/entities/CommonDataEntity.class
 com/bit/backend/services/impl/EmployeeLeaveService.class
+com/bit/backend/dtos/ReportProcurementDto.class
 com/bit/backend/controllers/AppointmentScheduleController.class
 com/bit/backend/services/FormDemoServiceI.class
 com/bit/backend/repositories/SupplierRepository.class
@@ -141,6 +143,7 @@ com/bit/backend/services/EmployeeLeaveServiceI.class
 com/bit/backend/mappers/ClientNotesMapper.class
 com/bit/backend/dtos/UserDto$UserDtoBuilder.class
 com/bit/backend/repositories/StaffServicesRepository.class
+com/bit/backend/services/impl/ReportProcurementServiceImpl.class
 com/bit/backend/repositories/LoginFormRepository.class
 com/bit/backend/dtos/FormDemoDto.class
 com/bit/backend/mappers/EmployeeScheduleMapper.class
@@ -182,6 +185,7 @@ com/bit/backend/controllers/ProductController.class
 com/bit/backend/controllers/ProductCategoryController.class
 com/bit/backend/controllers/TaxController.class
 com/bit/backend/mappers/LoginFormMapperImpl.class
+com/bit/backend/services/ReportProcurementService.class
 com/bit/backend/controllers/SupplierController.class
 com/bit/backend/dtos/TaxDto.class
 com/bit/backend/entities/ProductCategoryEntity.class
@@ -220,6 +224,7 @@ com/bit/backend/config/PasswordConfig.class
 com/bit/backend/controllers/EmployeeScheduleController.class
 com/bit/backend/mappers/PurchaseOrderDetailMapperImpl.class
 com/bit/backend/repositories/InventoryRepository.class
+com/bit/backend/controllers/ReportProcurementController.class
 com/bit/backend/services/impl/CommonDataService.class
 com/bit/backend/entities/GrnEntity.class
 com/bit/backend/services/UserServiceI.class

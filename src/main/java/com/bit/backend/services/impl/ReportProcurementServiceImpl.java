@@ -38,11 +38,10 @@ public class ReportProcurementServiceImpl implements ReportProcurementService {
             dto.setSupplier(row[1] != null ? row[1].toString() : null);
             dto.setOrderDate(row[2] != null ? row[2].toString() : null);
             dto.setExpectedDate(row[3] != null ? row[3].toString() : null);
-            dto.setLateDays(row[3] != null ? row[3].toString() : null);
-            dto.setTotalWorth(row[3] != null ? row[3].toString() : null);
+            dto.setLateDays(row[4] != null ? row[4].toString() : null);
+            dto.setTotalWorth(row[5] != null ? row[5].toString() : null);
 
             dtoList.add(dto);
-            // textcomment
         }
 
         return dtoList;
